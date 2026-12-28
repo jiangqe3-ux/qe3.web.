@@ -3,7 +3,7 @@ let lang="zh",filter='all'
 try{if(localStorage.getItem('qe3-language')==='en')lang='en'}catch{}
 const t=v=>v?.[lang]||'',tr=(z,e)=>lang==='zh'?z:e
 // Prefer the native asset on small displays and the wide delivery asset at 2K or high pixel density.
-const wideName=file=>'hd/'+file.split('/').pop()
+const wideName=file=>file.split('/').pop()
 const wideDisplay=matchMedia('(min-width: 1920px), (min-resolution: 1.5dppx)')
 function rendition(file){
  return wideDisplay.matches&&!(sizes[file]?.[0]>=2560)?wideName(file):file
