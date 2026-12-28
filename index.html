@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/ttf" href="medium.ttf" crossorigin><title>QE3 · 姜懿珊 Jiang Yishan</title>
+<style>
+@font-face{font-family:I;src:url(inter.ttf)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px Arial,sans-serif;color:#141416;background:#fafaf9}a,button{font:inherit;cursor:pointer;text-decoration:none;color:inherit;background:none;border:none;padding:0}button:hover,a:hover{color:#463bff}
+#home{height:max(100svh,57vw,640px);display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(ellipse 70% 42% at 50% 68%,#dddcff88,transparent)}
+header,.bar{margin:0 4vw;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-weight:bold;font-size:15px}header{height:7vw;min-height:72px}strong,h1,h2{font:normal 34px I,Arial;letter-spacing:-.075em;margin:0}sup{font:700 13px Arial;vertical-align:top}nav,aside,.switch,.line{display:flex;align-items:center;gap:2.7vw}aside,.all{justify-self:end}nav a:first-child:before{content:'●  ';color:#463bff;font-size:12px}aside a,#close,.chosen{padding:12px 22px;background:#141416;color:white;border-radius:40px}aside a:hover,#close:hover,.chosen:hover{background:#463bff;color:white}
+h1{display:flex;align-items:center;justify-content:center;font-size:11.85vw;line-height:1;margin-top:3vh;padding-right:.07em}svg{width:.89em;margin:.04em .045em 0 .105em;transition:.5s}svg:hover{transform:rotate(20deg) scale(1.1)}.line{justify-content:center;gap:1em;font-size:max(16px,1.4vw);margin-top:1.25vw}i{width:.33em;height:.33em;background:#463bff;border-radius:100%}
+#gallery{position:relative;flex:1;touch-action:pan-y;user-select:none;cursor:grab;animation:enter .7s}
+.slide{position:absolute;left:50%;top:49%;width:32vw;height:24vw;cursor:inherit}
+.art{position:relative;display:block;overflow:hidden;border-radius:1.5vw;width:100%;height:100%;box-shadow:0 15px 30px -18px #24204466;transition:.35s}
+.art img{width:100%;height:100%;object-fit:cover;position:absolute;left:0;top:0;pointer-events:none;transition:scale .6s}
+.art .c0{width:112%;left:-6%;height:178%;top:-46%}.art .c1{height:159%;object-position:top}.art .c2{width:114%;height:114%;left:-7%;top:-7%}.art .c5{height:133%;object-position:top}.art .c6{height:274%;object-position:top}
+.art b{position:absolute;right:4%;bottom:5%;background:white;border-radius:50%;width:max(40px,3.7vw);aspect-ratio:1;display:grid;place-items:center;font-size:26px}.slide:not(.current) b{opacity:0}
+@media(hover:hover){.art:hover img{scale:1.045}.art:hover{translate:0 -7px}.art:hover b{background:#463bff;color:white}}
+.bar{padding-bottom:4vh}.switch{gap:1vw}.arrow{border:1px solid #aaa;border-radius:100%;width:50px;height:50px;font-size:24px}.arrow:hover{color:white;background:#463bff}#caption{min-width:17vw;font-size:max(19px,1.65vw);letter-spacing:-.04em;font-weight:bold}small{display:block;color:#666;font:14px Arial;letter-spacing:0;margin-top:5px}#count{display:flex;align-items:center;gap:6px;font:14px monospace}#count button{height:14px;width:2px;background:#bbb}#count .on{height:26px;background:#463bff}
+main,footer{padding:0 4vw}main section{padding:6vw 0;border-top:1px solid #ccc}h2{font-size:7vw}#filters{margin:30px 0}#filters button{padding:10px 16px;border:1px solid #ccc;border-radius:40px;margin:3px}.grid,#about{display:grid;grid-template-columns:1fr 1fr;gap:4vw 2vw}.tile{text-align:left;font-size:22px;animation:enter .5s}.tile .art{aspect-ratio:4/3;height:auto;margin-bottom:18px}#about>img{width:80%;border-radius:18px}p{line-height:1.8}.job{display:block;border-top:1px solid #ccc;padding:20px 0;width:100%;text-align:left}footer{padding-block:6vw;background:#463bff;color:white;font-size:max(18px,2vw)}footer a:hover{color:white;text-decoration:underline}
+dialog{inset:0;margin:auto;width:100%;max-width:none;height:100%;max-height:none;border:0;padding:100px max(4vw,(100vw - 1180px)/2);overscroll-behavior:contain}dialog[open]{animation:enter .35s}html:has(dialog[open]){overflow:hidden}#close{position:fixed;right:3vw;top:24px}dialog h2{font-size:max(32px,5vw);letter-spacing:-.04em}.boards{overflow:auto;margin:32px 0}.boards img{display:block;width:100%;height:auto;cursor:zoom-in}.zoom img{width:180%;cursor:zoom-out}video{width:24%;vertical-align:top}
+@keyframes enter{from{opacity:0;translate:0 20px}}
+@media(min-aspect-ratio:5/3){header{height:6vw}h1{margin-top:1vw}}
+@media(max-width:760px){#home{height:max(100svh,150vw,620px)}header,.bar{font-size:13px}strong{font-size:24px}nav a:first-child{display:none}aside a{padding:9px 12px}h1{font-size:12.65vw;margin-top:6vh;transform:scaleY(1.18)}.line{font-size:3.24vw;gap:.6em;margin-top:6vw}.slide{width:74vw;height:64vw}.art{border-radius:4vw}.bar{grid-template-columns:1fr 1fr;gap:6vh}.switch{grid-column:1/-1;grid-row:1;justify-content:space-between}.arrow{width:42px;height:42px}#caption{font-size:17px}.grid,#about{grid-template-columns:1fr;gap:36px}h2{font-size:10vw}video{width:49%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style><link rel="stylesheet" href="motion.css?v=10">
+<header><a href="#home" id="logo"><i></i> QE3</a><nav></nav><aside></aside></header>
+<div id="home"><section id="stage">
+<div id="scene"></div>
+<div id="intro"><h1>Jiang<br>Yishan</h1><div id="role">Visual<br>Designer</div>
+<div id="signature"><div id="bio"></div><a href="#works" id="explore"></a></div></div>
+<div id="walltext"></div>
+<div id="indexList"></div><div id="spot"></div>
+<button id="pause" aria-label="暂停自动旋转">Ⅱ</button><div id="track"><b></b></div>
+</section></div>
+<main><section id=about></section><section id=works></section></main><footer id=contact></footer><dialog data-lenis-prevent></dialog>
+<script src="lenis.min.js"></script><script src=data.js></script><script src=sizes.js></script><script src="main.js?v=10"></script></html>
